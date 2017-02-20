@@ -1,6 +1,12 @@
 Welcome to the onionscan wiki!
 
-
+## Getting Dependencies 
+    - go get github.com/HouzuoGuo/tiedot
+    - go get golang.org/x/crypto/openpgp
+    - go get golang.org/x/net/proxy
+    - go get golang.org/x/net/html
+    - go get github.com/rwcarlsen/goexif/exif
+    - go get github.com/rwcarlsen/goexif/tiff
 
 ## Errors Running OnionScan
 
